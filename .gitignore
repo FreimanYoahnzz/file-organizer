@@ -5,3 +5,18 @@ __pycache__/
 log.txt
 rutas.json
 config.json
+# Entorno y herramientas
+.venv/
+.pytest_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Secretos y credenciales (integraciones futuras)
+.env
+.env.*
+correo.json
+token.json
+credentials.json
+*.token.json
